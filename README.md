@@ -1,4 +1,4 @@
-# Sabor Já 🍔 — Aplicativo Delivery (Flutter)
+# Sabor Já — Aplicativo Delivery (Flutter)
 
 Projeto Final — FATEC. Apenas interface (sem backend), com dados fictícios.
 
